@@ -42,7 +42,7 @@ public class Events extends Fragment implements LoaderCallbacks<ArrayList<Event>
      * @param  intWeek  The week number for which to fetch events
      * @return An instance of the current Fragment
      */
-    public static Events newInstance(Integer intWeek) {
+    public static Events newInstance(Integer intWeek, String strCity) {
 
         Events pageFragment = new Events();
         pageFragment.intWeek = intWeek;

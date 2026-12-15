@@ -71,7 +71,7 @@ public class Details implements Serializable {
      *
      * @return The price of the event
      */
-    public String getPrice() {
+    public Double getPrice() {
 
         return this.strPrice;
 
@@ -205,7 +205,7 @@ public class Details implements Serializable {
      *
      * @return The image of the event
      */
-    public URI getImage() {
+    public java.net.URL getImage() {
 
         return this.uriImage;
 
@@ -216,7 +216,7 @@ public class Details implements Serializable {
      *
      * @return The tickets of the event
      */
-    public URI getTickets() {
+    public String getTickets() {
 
         return this.uriTickets;
 

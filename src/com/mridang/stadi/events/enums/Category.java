@@ -6,7 +6,7 @@ package com.mridang.stadi.events.enums;
  */
 public enum Category {
 
-    MUSIC, SPORT, THEATRE, OTHER;
+    MUSIC, SPORT, OTHER;
 
     /*
      * This methods returns the enum corresponding to a string

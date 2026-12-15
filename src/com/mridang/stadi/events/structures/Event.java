@@ -53,7 +53,7 @@ public class Event implements Row, Serializable {
      *
      * @return  the location of the event
      */
-    public String getLocation() {
+    String getLocation() {
 
         return this.strLocation;
 
@@ -64,7 +64,7 @@ public class Event implements Row, Serializable {
      *
      * @return  the date of the release
      */
-    public Date getDate() {
+    public Long getDate() {
 
         return this.datDate;
 
@@ -102,7 +102,7 @@ public class Event implements Row, Serializable {
      *
      * @return  the identifier of the event
      */
-    public String getIdentifier() {
+    public String getId() {
 
         return this.strIdentifier;
 

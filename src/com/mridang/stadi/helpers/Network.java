@@ -94,7 +94,7 @@ public class Network {
      * @param  lstParams a list of name-value pairs to post
      * @return String    the results of the GET request
      */
-    public String doGet(String strUrl, List<NameValuePair> lstParams) throws Exception {
+    public String doGet(java.net.URI uriUrl, List<NameValuePair> lstParams) throws Exception {
 
         Integer intTry = 0;
 

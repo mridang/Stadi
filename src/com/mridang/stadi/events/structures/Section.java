@@ -28,7 +28,7 @@ public class Section implements Row {
      *
      * @return  the name of the category
      */
-    public String getName() {
+    public CharSequence getName() {
 
         return this.strName;
 

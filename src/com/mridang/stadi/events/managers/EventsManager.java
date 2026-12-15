@@ -25,7 +25,7 @@ public class EventsManager {
      * @param  objResults         the list of results to sort
      * @return ArrayList<Row>     The list of events, sorted and grouped
      */
-    public static ArrayList<Row> process(ArrayList<Event> lstEvents) {
+    public static java.util.List<Row> process(java.util.List<Event> lstEvents) {
 
         Iterator<Event> itrEvents = lstEvents.iterator();
 

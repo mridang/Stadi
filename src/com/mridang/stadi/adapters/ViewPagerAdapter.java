@@ -57,7 +57,7 @@ public class ViewPagerAdapter extends FragmentPagerAdapter {
      * @see android.support.v4.app.FragmentPagerAdapter#getCount()
      */
     @Override
-    public int getCount() {
+    public long getCount() {
 
         return intWeeks.length;
 
